@@ -386,7 +386,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({ searchMode = false }) => {
         </aside>
 
         {/* Product Results Column */}
-        <div className="lg:col-span-9 space-y-4">
+        <div className="lg:col-span-9 min-w-0 space-y-4">
           {/* Toolbar */}
           <div className="surface-card rounded-xl p-3 flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2">

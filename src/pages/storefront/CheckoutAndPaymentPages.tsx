@@ -151,8 +151,8 @@ export const CheckoutPage: React.FC = () => {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <div className="lg:col-span-8 space-y-5">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
+        <div className="lg:col-span-8 min-w-0 space-y-5">
           {/* Step 1: Contact & GST */}
           {step === 1 && (
             <div className="surface-card rounded-2xl p-6 space-y-5">
@@ -344,7 +344,7 @@ export const CheckoutPage: React.FC = () => {
         </div>
 
         {/* Right: Order Summary */}
-        <aside className="lg:col-span-4 surface-card rounded-2xl p-6 space-y-4 sticky top-24">
+        <aside className="lg:col-span-4 min-w-0 surface-card rounded-2xl p-5 sm:p-6 space-y-4 sticky top-24">
           <h3 className="font-display font-bold text-base">Order Summary</h3>
           <div className="space-y-2.5 max-h-60 overflow-y-auto pr-1">
             {cart.map((c) => {

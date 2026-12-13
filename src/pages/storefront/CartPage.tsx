@@ -66,9 +66,9 @@ export const CartPage: React.FC = () => {
         </button>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
         {/* Left: Line Items */}
-        <div className="lg:col-span-8 space-y-4">
+        <div className="lg:col-span-8 min-w-0 space-y-4">
           {cart.map((item) => {
             const prod = products.find((p) => p.id === item.productId);
             if (!prod) return null;
@@ -184,7 +184,7 @@ export const CartPage: React.FC = () => {
         </div>
 
         {/* Right: Order & Coupon Breakdown */}
-        <aside className="lg:col-span-4 surface-card rounded-2xl p-6 space-y-5 sticky top-24">
+        <aside className="lg:col-span-4 min-w-0 surface-card rounded-2xl p-5 sm:p-6 space-y-5 sticky top-24">
           <h2 className="font-display font-bold text-lg">Price Breakdown</h2>
 
           {/* Coupon Input */}

@@ -60,7 +60,7 @@ export const ComparePage: React.FC = () => {
               if (e.target.value) toggleCompare(e.target.value);
               e.target.value = '';
             }}
-            className="h-9 px-3 rounded-lg border text-xs outline-none cursor-pointer max-w-xs"
+            className="h-9 px-3 rounded-lg border text-xs outline-none cursor-pointer w-full sm:max-w-xs"
             style={{ backgroundColor: 'var(--bg-surface)', borderColor: 'var(--border-strong)' }}
           >
             <option value="" disabled>

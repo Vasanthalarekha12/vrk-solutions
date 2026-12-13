@@ -80,12 +80,12 @@ export const Header: React.FC = () => {
           color: 'var(--text-secondary)',
         }}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-9 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2 truncate">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 h-9 flex items-center justify-between gap-2 sm:gap-3 min-w-0">
+          <div className="flex-1 min-w-0 flex items-center gap-2 overflow-hidden">
             {topBanner ? (
               <button
                 onClick={() => navigate(topBanner.targetView)}
-                className="flex items-center gap-2 truncate cursor-pointer hover:underline text-left"
+                className="flex items-center gap-2 min-w-0 max-w-full cursor-pointer hover:underline text-left"
               >
                 <span
                   className="px-1.5 py-0.5 rounded font-semibold text-[10px] shrink-0"
@@ -96,7 +96,7 @@ export const Header: React.FC = () => {
                 <span className="truncate">{topBanner.title}</span>
               </button>
             ) : (
-              <span>Pan-India Enterprise IT Procurement & Custom Workstations</span>
+              <span className="truncate">Pan-India Enterprise IT Procurement</span>
             )}
           </div>
 
@@ -137,20 +137,20 @@ export const Header: React.FC = () => {
           borderColor: 'var(--border-subtle)',
         }}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3 md:gap-6">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2 sm:gap-4 md:gap-6 min-w-0">
           {/* Left: Mobile Menu + Brand */}
-          <div className="flex items-center gap-2.5 shrink-0">
+          <div className="flex items-center gap-2 min-w-0 shrink">
             <button
               onClick={() => setMobileMenuOpen(true)}
-              className="lg:hidden p-2 rounded-lg border cursor-pointer"
+              className="lg:hidden p-1.5 sm:p-2 rounded-lg border cursor-pointer shrink-0"
               style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-primary)' }}
               aria-label="Open menu"
             >
-              <Menu className="w-5 h-5" />
+              <Menu className="w-4 h-4 sm:w-5 sm:h-5" />
             </button>
             <button
               onClick={() => navigate('home')}
-              className="group text-left cursor-pointer"
+              className="group text-left cursor-pointer min-w-0"
               aria-label="VRK Solutions Home"
             >
               <BrandLogo />

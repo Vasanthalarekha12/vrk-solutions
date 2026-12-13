@@ -249,7 +249,7 @@ export const AdminShell: React.FC = () => {
 
               {/* Interactive Revenue Chart + Category Split */}
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-                <div className="lg:col-span-8 surface-card rounded-2xl p-5 space-y-4">
+                <div className="lg:col-span-8 min-w-0 surface-card rounded-2xl p-5 space-y-4">
                   <div className="flex items-center justify-between flex-wrap gap-2">
                     <div>
                       <h2 className="font-display font-bold text-base">Sales & B2B Revenue Trajectory</h2>
@@ -297,7 +297,7 @@ export const AdminShell: React.FC = () => {
                   </div>
                 </div>
 
-                <div className="lg:col-span-4 surface-card rounded-2xl p-5 space-y-4">
+                <div className="lg:col-span-4 min-w-0 surface-card rounded-2xl p-5 space-y-4">
                   <h2 className="font-display font-bold text-base">Revenue Mix by Segment</h2>
                   <div className="space-y-3.5 text-xs">
                     {[

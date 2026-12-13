@@ -152,7 +152,7 @@ export const CustomerDashboardPage: React.FC = () => {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* Left Navigation */}
-        <aside className="lg:col-span-3 surface-card rounded-2xl p-4 space-y-4">
+        <aside className="lg:col-span-3 min-w-0 surface-card rounded-2xl p-4 space-y-4">
           <div className="p-3 rounded-xl space-y-1" style={{ backgroundColor: 'var(--bg-subtle)' }}>
             <div className="flex items-center justify-between gap-2">
               <p className="font-display font-bold text-sm truncate">{user.name}</p>
@@ -209,7 +209,7 @@ export const CustomerDashboardPage: React.FC = () => {
         </aside>
 
         {/* Right Content */}
-        <div className="lg:col-span-9 space-y-6">
+        <div className="lg:col-span-9 min-w-0 space-y-6">
           {tab === 'orders' && (
             <div className="space-y-4">
               <div className="flex items-center justify-between">

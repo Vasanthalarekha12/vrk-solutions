@@ -90,10 +90,10 @@ const AppRouter: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col w-full max-w-full overflow-x-clip">
       <SplashLoader visible={isBooting} />
       <Header />
-      <main className="flex-1">{renderStorefrontView()}</main>
+      <main className="flex-1 w-full min-w-0">{renderStorefrontView()}</main>
       <Footer />
       <CartDrawer />
       <GstInvoiceModal order={activeInvoiceOrder} onClose={() => setActiveInvoiceOrder(null)} />

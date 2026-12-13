@@ -76,7 +76,7 @@ export const ContactPage: React.FC = () => {
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid grid-cols-1 lg:grid-cols-12 gap-8">
-      <div className="lg:col-span-5 space-y-5">
+      <div className="lg:col-span-5 min-w-0 space-y-5">
         <Badge tone="teal">24/7 Enterprise Support Desk</Badge>
         <h1 className="font-display font-extrabold text-3xl">Contact VRK Solutions</h1>
         <p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
@@ -108,7 +108,7 @@ export const ContactPage: React.FC = () => {
         </div>
       </div>
 
-      <form onSubmit={handleSubmit} className="lg:col-span-7 surface-card rounded-3xl p-6 sm:p-8 space-y-4">
+      <form onSubmit={handleSubmit} className="lg:col-span-7 min-w-0 surface-card rounded-3xl p-6 sm:p-8 space-y-4">
         <h2 className="font-display font-bold text-xl">Send an Enquiry</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <Input label="Your Name" required value={name} onChange={(e) => setName(e.target.value)} />

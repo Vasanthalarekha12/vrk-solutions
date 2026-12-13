@@ -165,19 +165,19 @@ export const BulkOrderPage: React.FC = () => {
       </div>
 
       {/* Main Builder */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
         {/* Left: Line Items */}
-        <div className="lg:col-span-7 space-y-4">
+        <div className="lg:col-span-7 min-w-0 space-y-4">
           <div className="surface-card rounded-2xl p-5 space-y-4">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <h2 className="font-display font-bold text-lg" style={{ color: 'var(--text-primary)' }}>
                 1. Configure Hardware Quantities
               </h2>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto">
                 <select
                   value={selectedAddId}
                   onChange={(e) => setSelectedAddId(e.target.value)}
-                  className="h-9 px-2.5 rounded-lg border text-xs max-w-[220px] outline-none"
+                  className="h-9 px-2.5 rounded-lg border text-xs flex-1 sm:flex-initial sm:max-w-[220px] min-w-0 outline-none"
                   style={{ backgroundColor: 'var(--bg-surface)', borderColor: 'var(--border-strong)' }}
                 >
                   {products.map((p) => (
@@ -274,7 +274,7 @@ export const BulkOrderPage: React.FC = () => {
         </div>
 
         {/* Right: Company & GSTIN Form */}
-        <form onSubmit={handleSubmitQuote} className="lg:col-span-5 surface-card rounded-2xl p-6 space-y-4">
+        <form onSubmit={handleSubmitQuote} className="lg:col-span-5 min-w-0 surface-card rounded-2xl p-5 sm:p-6 space-y-4">
           <div className="flex items-center gap-2">
             <Building2 className="w-5 h-5" style={{ color: 'var(--accent-secondary)' }} />
             <h2 className="font-display font-bold text-lg" style={{ color: 'var(--text-primary)' }}>

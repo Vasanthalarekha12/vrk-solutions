@@ -106,9 +106,9 @@ export const ProductDetailPage: React.FC = () => {
       </div>
 
       {/* Main Two-Column Hero */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-10 items-start">
         {/* Left: Image Gallery */}
-        <div className="lg:col-span-6 space-y-3 lg:sticky lg:top-24">
+        <div className="lg:col-span-6 min-w-0 space-y-3 lg:sticky lg:top-24">
           <div
             onClick={() => setZoomOpen(true)}
             className="relative aspect-[4/3] rounded-3xl overflow-hidden border cursor-zoom-in group"
@@ -151,7 +151,7 @@ export const ProductDetailPage: React.FC = () => {
         </div>
 
         {/* Right: Buying Console */}
-        <div className="lg:col-span-6 space-y-5">
+        <div className="lg:col-span-6 min-w-0 space-y-5">
           <div className="space-y-2">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2 text-xs">
@@ -652,18 +652,18 @@ export const ProductDetailPage: React.FC = () => {
 
       {/* Sticky Mobile Add-to-Cart Bar */}
       <div
-        className="md:hidden fixed bottom-16 left-0 right-0 z-30 p-3 border-t flex items-center justify-between gap-3"
+        className="md:hidden fixed bottom-16 left-0 right-0 z-30 px-3 py-2.5 border-t flex items-center justify-between gap-2 max-w-full"
         style={{ backgroundColor: 'var(--bg-surface)', borderColor: 'var(--border-strong)' }}
       >
-        <div>
-          <p className="font-mono-num font-bold text-base" style={{ color: 'var(--text-primary)' }}>
+        <div className="min-w-0">
+          <p className="font-mono-num font-bold text-sm truncate" style={{ color: 'var(--text-primary)' }}>
             {formatINR(displayedUnit * qty)}
           </p>
-          <p className="text-[10px]" style={{ color: 'var(--text-muted)' }}>
+          <p className="text-[10px] truncate" style={{ color: 'var(--text-muted)' }}>
             {customerMode === 'b2b' ? 'Excl. GST' : 'Incl. GST'} · {qty} unit(s)
           </p>
         </div>
-        <div className="flex gap-2">
+        <div className="flex gap-1.5 shrink-0">
           <Button size="sm" disabled={stockStatus === 'out-of-stock'} onClick={() => addToCart(product.id, qty, selectedVariant)}>
             Add to Cart
           </Button>

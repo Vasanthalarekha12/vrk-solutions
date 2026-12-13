@@ -47,8 +47,8 @@ export const HomePage: React.FC = () => {
       {/* 1. HERO SECTION */}
       <section className="relative overflow-hidden border-b" style={{ borderColor: 'var(--border-subtle)', backgroundColor: 'var(--bg-surface)' }}>
         <div className="absolute inset-0 vrk-grid-bg opacity-35 pointer-events-none" />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14 lg:py-16 relative grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          <div className="lg:col-span-6 space-y-5">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-14 lg:py-16 relative grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-10 items-center">
+          <div className="lg:col-span-6 min-w-0 space-y-5">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold border" style={{ backgroundColor: 'var(--bg-subtle)', borderColor: 'var(--border-strong)', color: 'var(--accent-primary)' }}>
               <Sparkles className="w-3.5 h-3.5" />
               B2B & Retail IT Hardware
@@ -102,7 +102,7 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* Right Hero Showcase Card */}
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-6 min-w-0">
             <div
               className="rounded-3xl overflow-hidden border relative group"
               style={{
@@ -124,18 +124,18 @@ export const HomePage: React.FC = () => {
                   className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-t"
                   style={{ backgroundColor: 'var(--bg-surface)', borderColor: 'var(--border-subtle)' }}
                 >
-                  <div>
-                    <div className="flex items-center gap-2">
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-2 flex-wrap">
                       <Badge tone="primary">Flagship Pick</Badge>
                       <span className="text-xs font-mono-num" style={{ color: 'var(--text-muted)' }}>
                         {heroFlagship.sku}
                       </span>
                     </div>
-                    <p className="font-display font-bold text-sm sm:text-base mt-1" style={{ color: 'var(--text-primary)' }}>
+                    <p className="font-display font-bold text-sm sm:text-base mt-1 truncate" style={{ color: 'var(--text-primary)' }}>
                       {heroFlagship.name}
                     </p>
                   </div>
-                  <div className="flex items-center gap-3 shrink-0">
+                  <div className="flex items-center justify-between sm:justify-end gap-3 shrink-0">
                     <div className="sm:text-right">
                       <p className="font-mono-num font-bold text-lg" style={{ color: 'var(--text-primary)' }}>
                         {formatINR(computeDisplayPrice(heroFlagship.priceExclGst, heroFlagship.gstRate, customerMode))}
@@ -157,7 +157,7 @@ export const HomePage: React.FC = () => {
 
       {/* 2. TRUST & SERVICE INDICATORS */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 -mt-8">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           {[
             { icon: FileCheck2, title: 'GST Billing', desc: 'HSN tax invoices' },
             { icon: Truck, title: 'Free Delivery', desc: 'Insured above ₹25k' },
@@ -166,7 +166,7 @@ export const HomePage: React.FC = () => {
           ].map((item) => {
             const Icon = item.icon;
             return (
-              <div key={item.title} className="surface-card rounded-2xl p-4 flex items-center gap-3">
+              <div key={item.title} className="surface-card rounded-2xl p-3.5 sm:p-4 flex items-center gap-3 min-w-0">
                 <div
                   className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
                   style={{ backgroundColor: 'var(--accent-primary-soft)', color: 'var(--accent-primary)' }}
@@ -236,7 +236,7 @@ export const HomePage: React.FC = () => {
           </h2>
 
           <div
-            className="inline-flex p-1 rounded-xl border overflow-x-auto max-w-full"
+            className="grid grid-cols-2 sm:inline-flex p-1 rounded-xl border w-full sm:w-auto gap-1"
             style={{ backgroundColor: 'var(--bg-subtle)', borderColor: 'var(--border-subtle)' }}
           >
             {(
@@ -343,14 +343,14 @@ export const HomePage: React.FC = () => {
       {/* 7. DEDICATED B2B BULK ORDER & GST SPOTLIGHT */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <div
-          className="rounded-3xl p-6 sm:p-8 border grid grid-cols-1 lg:grid-cols-12 gap-6 items-center"
+          className="rounded-3xl p-5 sm:p-8 border grid grid-cols-1 lg:grid-cols-12 gap-6 items-center"
           style={{
             backgroundColor: 'var(--bg-inverse)',
             color: 'var(--text-inverse)',
             borderColor: 'var(--border-strong)',
           }}
         >
-          <div className="lg:col-span-7 space-y-3">
+          <div className="lg:col-span-7 min-w-0 space-y-3">
             <span
               className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold"
               style={{ backgroundColor: 'rgba(20, 184, 166, 0.18)', color: '#2dd4bf' }}
@@ -373,7 +373,7 @@ export const HomePage: React.FC = () => {
               ))}
             </div>
           </div>
-          <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+          <div className="lg:col-span-5 min-w-0 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
             <Button size="lg" variant="teal" rightIcon={<ArrowRight className="w-4 h-4" />} onClick={() => navigate('bulk-order')}>
               Build Bulk Quote
             </Button>
